@@ -1,1 +1,0 @@
-# Myocardial-Infraction-Prediction-
